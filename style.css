@@ -100,6 +100,7 @@ body {
     justify-content: center;
     align-items: center;
     padding: 60px;
+    margin-bottom: 90px;;
 }
 .third-section p {
     width: 600px;
@@ -108,4 +109,41 @@ body {
 }
 .third-section strong {
     margin-left: 350px;
+}
+.sign-up {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.form {
+    padding: 20px 40px;
+    flex: 0 1 auto;
+    background-color: #3882f6;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 600px;
+}
+.text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #fff;
+    width: 400px;
+}
+.text h2 {
+    font-weight: 900;
+    font-size: 20px;
+}
+.text p {
+    font-size: 12px;
+}
+.form button {
+    background-color: transparent;
+    color: white;
+    border-radius: 7px;
+    border: 1px solid white;
+    width: 100px;
+    padding: 5px 10px;
+    transform: translateY(5px);
 }
