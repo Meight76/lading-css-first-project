@@ -16,11 +16,11 @@ body {
     height:auto;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 30px 10px 30px;
+    padding: 10px 60px;
 }
 .navbar ul {
     display: flex;
-    gap: 10px;
+    gap: 20px;
     list-style-type: none;
 }
 .navbar a {
@@ -29,6 +29,35 @@ body {
 }
 .navbar h1 {
     font-weight: 900;
-    font-size: 30px;;
+    font-size: 25px;;
     color: #fff;
+}
+.first-section {
+    background-color: #1f2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 50px 30px 60px 30px;
+}
+.left-side h1 {
+    width: 350px;
+    font-size: 48px;
+    font-weight: 900;
+    color: #fff;
+}
+.left-side p {
+    width: 350px;;
+    color: #fff;
+    overflow-wrap: break-word;
+}
+.left-side button {
+    background-color: #3882f6;
+    color: white;
+    border-radius: 7px;
+    padding: 8px 18px;
+    font-weight: 600;
+    outline: none;
+    border: none;
+    margin-top: 5px;
 }
