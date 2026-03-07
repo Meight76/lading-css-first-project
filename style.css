@@ -93,3 +93,19 @@ body {
     font-size: 15px;
     max-width: 250px;
 }
+.third-section {
+    display: flex;
+    background-color: hsl(0, 0%, 90%);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+}
+.third-section p {
+    width: 600px;
+    font-size: 25px;
+    font-weight: 300;
+}
+.third-section strong {
+    margin-left: 350px;
+}
